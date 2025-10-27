@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luxora | Premium Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">Luxora</div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#products">Shop</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="cart-icon" id="cart-btn">🛒 <span id="cart-count">0</span></div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Elevate Your Style</h1>
+    <p>Luxury Clothing, Watches, and AirPods for the modern you.</p>
+    <a href="#products" class="btn">Shop Now</a>
+  </section>
+
+  <!-- Filters -->
+  <div class="filter-buttons">
+    <button class="filter-btn active" data-category="all">All</button>
+    <button class="filter-btn" data-category="clothing">Clothing</button>
+    <button class="filter-btn" data-category="watches">Watches</button>
+    <button class="filter-btn" data-category="airpods">AirPods</button>
+  </div>
+
+  <!-- Products -->
+  <section id="products" class="product-grid">
+    <div class="product" data-category="clothing" data-name="Leather Jacket" data-price="249" data-img="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f">
+      <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f" alt="Leather Jacket">
+      <h3>Classic Leather Jacket</h3>
+      <p>$249</p>
+      <button class="add-cart">Add to Cart</button>
+    </div>
+
+    <div class="product" data-category="watches" data-name="Rolex Oyster Perpetual" data-price="12999" data-img="https://images.unsplash.com/photo-1523275335684-37898b6baf30">
+      <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30" alt="Watch">
+      <h3>Rolex Oyster Perpetual</h3>
+      <p>$12,999</p>
+      <button class="add-cart">Add to Cart</button>
+    </div>
+
+    <div class="product" data-category="airpods" data-name="AirPods Pro" data-price="249" data-img="https://images.unsplash.com/photo-1585386959984-a41552231693">
+      <img src="https://images.unsplash.com/photo-1585386959984-a41552231693" alt="AirPods">
+      <h3>Apple AirPods Pro</h3>
+      <p>$249</p>
+      <button class="add-cart">Add to Cart</button>
+    </div>
+
+    <div class="product" data-category="clothing" data-name="Designer Hoodie" data-price="199" data-img="https://images.unsplash.com/photo-1512436991641-6745cdb1723f">
+      <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f" alt="Hoodie">
+      <h3>Designer Hoodie</h3>
+      <p>$199</p>
+      <button class="add-cart">Add to Cart</button>
+    </div>
+  </section>
+
+  <!-- Cart Sidebar -->
+  <div class="cart-sidebar" id="cart-sidebar">
+    <h2>Your Cart</h2>
+    <div id="cart-items"></div>
+    <div class="cart-total">
+      <h3>Total: $<span id="total-price">0</span></h3>
+    </div>
+    <button id="checkout-btn" class="btn">Checkout</button>
+    <button id="close-cart" class="btn-secondary">Close</button>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Luxora. All rights reserved.</p>
+    <div class="socials">
+      <a href="#">Instagram</a> | <a href="#">Facebook</a> | <a href="#">Twitter</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
